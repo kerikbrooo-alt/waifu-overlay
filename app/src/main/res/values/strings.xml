@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">Waifu Overlay</string>
+    <string name="accessibility_desc">Автономные клики для вайфу-ассистента</string>
+</resources>
