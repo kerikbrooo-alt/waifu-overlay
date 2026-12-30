@@ -206,7 +206,7 @@ public class FloatingService extends Service {
         Notification notif = new Notification.Builder(this, channelId)
                 .setContentTitle("Вайфу на экране")
                 .setContentText("Ассистентка активна")
-                .setSmallIcon(android.R.drawable.sym_def_app_icon)
+                .setSmallIcon(android.R.drawable.ic_dialog_info)
                 .build();
         startForeground(1, notif);
     }
