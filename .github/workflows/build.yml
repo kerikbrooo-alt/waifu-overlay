@@ -18,14 +18,13 @@ jobs:
           distribution: 'temurin'
           java-version: '17'
 
-      - name: Download Gradle 8.2.2
-        run: |
-          curl -fL -A "Mozilla/5.0 (X11; Linux x86_64)" "https://downloads.gradle.org/distributions/gradle-8.2.2-bin.zip" -o gradle.zip
-          unzip -q gradle.zip
+      - name: Setup Gradle 8.5
+        uses: gradle/actions/setup-gradle@v3
+        with:
+          gradle-version: '8.5'
 
       - name: Build Debug APK
-        run: |
-          ./gradle-8.2.2/bin/gradle assembleDebug --stacktrace --no-daemon
+        run: gradle assembleDebug --no-daemon
 
       - name: Upload APK
         uses: actions/upload-artifact@v4
